@@ -8,11 +8,11 @@ public class CseController {
 
     @GetMapping("/home")
     public String disk() {
-        return "Welcome to jenkins";
+        return "Welcome to aditya";
     }
 
     @GetMapping("/cse")
     public String disk2() {
-        return "Welcome to aditya";
+        return "Welcome to cse";
     }
 }
