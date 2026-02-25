@@ -8,7 +8,7 @@ public class CseController {
 
     @GetMapping("/home")
     public String disk() {
-        return "Welcome to aditya";
+        return "Designed By 23MH1A05I7";
     }
 
     @GetMapping("/cse")
